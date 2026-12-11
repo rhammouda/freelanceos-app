@@ -1,0 +1,36 @@
+{
+  "name": "FreelanceOS",
+  "short_name": "FreelanceOS",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#fbfcff",
+  "theme_color": "#2f5bea",
+  "description": "Missions, activité, frais et factures des freelances — fonctionne hors ligne.",
+  "orientation": "any",
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "icons/Icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/Icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/Icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/Icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "lang": "fr"
+}
